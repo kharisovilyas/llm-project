@@ -1,5 +1,7 @@
 """Извлечение сущностей и связей из чанка. Требование FR-1."""
 
+from collections.abc import Iterator
+
 from pydantic import BaseModel, ValidationError
 
 from assistant.infra.config import vocabulary
@@ -32,6 +34,24 @@ class _RelationRow(BaseModel):
 class _Extraction(BaseModel):
     entities: list[_EntityRow]
     relations: list[_RelationRow]
+
+
+def _installed_parts(text: str) -> Iterator[Relation]:
+    """Читает однозначные строки перечня деталей в разделе состава узлов."""
+    model = None
+    in_parts = False
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("#"):
+            in_parts = line.casefold() == "## состав узлов"
+            model = None
+        elif in_parts and "установлены следующие узлы" in line.casefold():
+            models = [code for code in find_codes(line) if code_type(code) == "Model"]
+            model = Entity("Model", models[0]) if len(models) == 1 else None
+        elif model and line.startswith("- ") and "деталь" in line.casefold():
+            parts = [code for code in find_codes(line) if code_type(code) == "Part"]
+            if len(parts) == 1:
+                yield Relation(model, "HAS_PART", Entity("Part", parts[0]))
 
 
 def extract_chunk(chunk: Chunk, llm: LLMClient) -> ExtractionResult:
@@ -111,6 +131,9 @@ def extract_chunk(chunk: Chunk, llm: LLMClient) -> ExtractionResult:
             result.dropped += 1
             continue
         entities.update((subject, obj))
+        relations.add(relation)
+    for relation in _installed_parts(chunk.text):
+        entities.update((relation.subject, relation.object))
         relations.add(relation)
     result.entities = sorted(entities, key=lambda entity: entity.node_id)
     result.relations = sorted(relations, key=lambda rel: (rel.subject.node_id, rel.type, rel.object.node_id))
