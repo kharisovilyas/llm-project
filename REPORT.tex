@@ -1,25 +1,28 @@
 % Сборка: tectonic REPORT.tex (или XeLaTeX в Overleaf).
-\documentclass[11pt,a4paper]{article}
+\documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\IfFontExistsTF{Libertinus Serif}{\setmainfont{Libertinus Serif}}{\setmainfont{DejaVu Serif}}
+\setmainfont{Times New Roman}
 \usepackage[russian]{babel}
 \usepackage[left=25mm,right=23mm,top=21mm,bottom=23mm]{geometry}
 \usepackage{titlesec,booktabs,tabularx,xcolor,hyperref}
 \definecolor{ink}{HTML}{173F68}
 \hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Ассистент сервисной службы ПолярТех}}
-\titlespacing*{\section}{0pt}{1.1ex}{0.4ex}
+\linespread{1.16}
+\raggedbottom
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{2ex}{0.8ex}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
+\setlength{\parskip}{6pt}
 \setlength{\emergencystretch}{2em}
 \renewcommand{\arraystretch}{1.20}
 \newcommand{\pending}{\ensuremath{\ast}}
-\newcommand{\head}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\newcommand{\head}[1]{\section{#1}}
 \begin{document}
-{\small Университет ИТМО \hfill Школа ИИ-культуры}\par
-\smallskip\hrule\bigskip
-{\large Итоговый проект по курсу «ИИ-мышление: Наука и технологии»}\par
-{\raggedright\huge\bfseries Ассистент сервисной службы\\ «ПолярТех»\par}\par
-Ильяс Харисов и Игорь Кадочников \hfill 2026\par
+{\normalsize Университет ИТМО}\par
+
+{\normalsize Итоговый проект по курсу «ИИ-мышление: Наука и технологии»}\par
+{\raggedright\fontsize{21}{25}\selectfont\bfseries Ассистент сервисной службы «ПолярТех»\par}
+Ильяс Харисов и Игорь Кадочников\par
 \href{https://github.com/kharisovilyas/llm-project}{github.com/kharisovilyas/llm-project}
 
 \head{Задача}
@@ -38,7 +41,7 @@
 \head{Результаты}
 Прогоны используют \texttt{qwen3:4b-instruct-2507-q4\_K\_M} и модель эмбеддингов \texttt{bge-m3}. Плоский RAG дал 12 верных ответов на 24 открытых вопроса. Пять простых вопросов решены верно; из семи вопросов, требующих нескольких документов, решены четыре.
 
-\begin{center}
+\begin{center}\small\renewcommand{\arraystretch}{1.12}
 \begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
 Тип вопроса & baseline & local & global & agent\\\midrule
 Локальный факт & 5/5 & \pending & \pending & \pending\\
@@ -58,7 +61,7 @@
 \subsection*{Качество извлечения}
 На 16 документах с эталонной разметкой полнота связей выросла с 73,3\% до 93,2\% после разбора перечней деталей. Фильтры отклонили 43 элемента. Счётчик объединяет сущности и связи.
 
-\begin{center}
+\begin{center}\small\renewcommand{\arraystretch}{1.12}
 \begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
 Объект проверки & Precision & Recall\\\midrule
 Сущности & 98,2\% & 98,8\%\\
@@ -84,6 +87,7 @@
 \item[Генерация сводки.] В сводке сообщества 0 модель назвала AR-310 линейкой. В действительности это модель витрины из линейки «Арктика». Ошибка возникла при описании уже рассчитанных чисел.
 \end{description}
 
+\newpage
 \head{Границы системы}
 Агент проверяет происхождение артикула и уточняет количество, если пользователь его не назвал. До подтверждения он возвращает параметры предполагаемого заказа. При подтверждении инструмент обращается к ERP и возвращает номер созданного заказа. Нулевой остаток, отсутствие записи и сбой сервиса обрабатываются отдельно. Повторы и подтверждение проверены на подставных инструментах. Результат сквозной проверки с ERP ожидается в задаче \#9.
 
