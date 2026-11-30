@@ -21,6 +21,7 @@ SYSTEM = (
     "Цены указывай в рублях, остатки в штуках. Различай отсутствие данных и нулевой остаток."
 )
 NUMBER = r"(?<![\w.,-])-?(?:\d{1,3}(?:[ \xa0\u202f]\d{3})+|\d+)(?:[.,]\d+)?(?!\d)"
+QUANTITY_NUMBER = re.compile(rf"({NUMBER})(\w*)")
 MEASURE = re.compile(rf"({NUMBER})\s*(руб|₽|шт|единиц)", re.I)
 ORDER_ID = re.compile(r"\bSO-\d+\b", re.I)
 
@@ -30,7 +31,7 @@ def _quantity_named(question: str, qty: object) -> bool:
         return False
     # Убираем даже небрежно записанные коды вроде «AR 210».
     prose = re.sub(r"\b[a-zа-я]{1,2}[- ]?\d{2,4}[a-zа-я]?\b", " ", question, flags=re.I)
-    return re.search(rf"(?<![\w.,-]){qty}(?![\w]|[.,]\d)", prose) is not None
+    return any(not suffix and "".join(number.split()) == str(qty) for number, suffix in QUANTITY_NUMBER.findall(prose))
 
 
 def _order_args_valid(args: dict, codes: set[str]) -> bool:
