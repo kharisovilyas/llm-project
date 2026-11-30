@@ -1,0 +1,127 @@
+{
+  "case": "dev-17",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "fail_rate": 0.3,
+  "fail_seed": 31,
+  "erp_http": [
+    {
+      "method": "GET",
+      "path": "/stock/P-1042B",
+      "query": {
+        "warehouse": "Казань"
+      },
+      "status": 503,
+      "body": {
+        "detail": "ERP временно недоступна"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/stock/P-1042B",
+      "query": {
+        "warehouse": "Казань"
+      },
+      "status": 503,
+      "body": {
+        "detail": "ERP временно недоступна"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/stock/P-1042B",
+      "query": {
+        "warehouse": "Казань"
+      },
+      "status": 200,
+      "body": {
+        "part_id": "P-1042B",
+        "warehouse": "Казань",
+        "qty": 3,
+        "discontinued": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/parts/P-1042B",
+      "query": {},
+      "status": 200,
+      "body": {
+        "part_id": "P-1042B",
+        "name": "пусковое реле",
+        "price_rub": 2630,
+        "discontinued": false
+      }
+    }
+  ],
+  "outcome": {
+    "text": "Для устранения ошибки E-17 на оборудовании AR-210 необходимо заказать деталь **P-1042B** (пусковое реле).\n\n- **Остаток на складе в Казани**: 3 штуки  \n- **Цена**: 2630 рублей за штуку  \n\nДеталь в наличии и не прекращена. Готова к заказу.",
+    "sources": [
+      "bulletin_SB-2025-03.md",
+      "manual_AR-210.md",
+      "manual_AR-220.md",
+      "manual_AR-310.md",
+      "report_R-2025-012.md",
+      "report_R-2025-028.md",
+      "report_R-2025-036.md"
+    ],
+    "refused": false,
+    "steps": [
+      {
+        "tool": "search_knowledge",
+        "args": {
+          "question": "Ошибка E-17 на AR-210. Какая деталь решает эту ошибку?"
+        },
+        "result": {
+          "answer": "Ошибка E-17 на AR-210 указывает на неисправность пускового реле.\n\nАнализ цепочки:\n\n1. E-17 -INDICATES-> пусковое реле  \n2. AR-210 -FAILED-> пусковое реле  \n3. AR-210 -HAS_PART-> P-1042  \n4. P-1042 -IS_A-> пусковое реле  \n5. P-1042 -REPLACED_BY-> P-1042B  \n\nСледовательно, деталь, которая решает ошибку E-17 на AR-210, — это **P-1042B**, так как она заменяет P-1042, а P-1042 — это пусковое реле, которое вызывает ошибку E-17.\n\n**Последняя деталь цепочки замен:** **P-1042B** ✅\n\nОтвет: **P-1042B**",
+          "facts": [
+            "1. E-17 -INDICATES-> пусковое реле",
+            "2. AR-210 -FAILED-> пусковое реле",
+            "3. AR-210 -HAS_PART-> P-1042",
+            "4. P-1042 -IS_A-> пусковое реле",
+            "5. P-1042 -REPLACED_BY-> P-1042B"
+          ],
+          "sources": [
+            "bulletin_SB-2025-03.md",
+            "manual_AR-210.md",
+            "manual_AR-220.md",
+            "manual_AR-310.md",
+            "report_R-2025-012.md",
+            "report_R-2025-028.md",
+            "report_R-2025-036.md"
+          ],
+          "refused": false
+        },
+        "error": null
+      },
+      {
+        "tool": "check_stock",
+        "args": {
+          "part_id": "P-1042B",
+          "warehouse": "Казань"
+        },
+        "result": {
+          "part_id": "P-1042B",
+          "warehouse": "Казань",
+          "qty": 3,
+          "discontinued": false
+        },
+        "error": null
+      },
+      {
+        "tool": "get_price",
+        "args": {
+          "part_id": "P-1042B"
+        },
+        "result": {
+          "part_id": "P-1042B",
+          "name": "пусковое реле",
+          "price_rub": 2630,
+          "discontinued": false
+        },
+        "error": null
+      }
+    ],
+    "needs_confirmation": false,
+    "pending_action": null
+  }
+}

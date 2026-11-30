@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-874",
+  "object": "chat.completion",
+  "created": 1796064544,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, какая деталь нужна при ошибке E-14 на AR-320. Ошибки E-17 и E-19 связаны с пусковым реле и блоком освещения, но ошибка E-14 не упоминается. Также в сводке нет информации о деталях, необходимых для ошибки E-14. Следовательно, по заданному вопросу ответа нет в сводке.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens": 127,
+    "total_tokens": 452
+  }
+}

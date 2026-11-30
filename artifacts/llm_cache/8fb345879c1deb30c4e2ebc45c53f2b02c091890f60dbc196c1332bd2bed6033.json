@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-358",
+  "object": "chat.completion",
+  "created": 1796063923,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Какую деталь заказать при ошибке E-17 на AR-210?\"\n\nСводка говорит о двух ошибках: E-16 и E-23, связанных с реле давления и реле протока. Ошибка E-17 не упоминается в сводке. Сводка содержит только сведения по ошибкам E-16 и E-23, а не по E-17.\n\nСледовательно, в сводке нет информации о детали, связанной с ошибкой E-17.\n\nОтвет: 0 (так как в сводке отсутствуют сведения по ошибке E-17).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 315,
+    "prompt_tokens_details": {
+      "cached_tokens": 83
+    },
+    "completion_tokens": 178,
+    "total_tokens": 493
+  }
+}

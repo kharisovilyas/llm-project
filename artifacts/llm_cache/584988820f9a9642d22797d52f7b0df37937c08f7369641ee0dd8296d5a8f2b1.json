@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-146",
+  "object": "chat.completion",
+  "created": 1796063900,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Какую деталь заказать при ошибке E-17 на AR-210?\"\n\nСводка содержит информацию только о моделях «Гольфстрим» и «GS-510», а не о модели AR-210.  \nОшибки в сводке указаны только E-14 и E-21, а не E-17.  \nДетали, перечисленные в сводке, — P-1118 и P-2057C — относятся к ошибкам E-14 и E-21, а не к E-17.  \nМодель AR-210 не упоминается в сводке.\n\nСледовательно, в сводке нет сведений о ошибке E-17 на модели AR-210.\n\nОтвет: 0 (нет сведений в сводке).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 89
+    },
+    "completion_tokens": 228,
+    "total_tokens": 568
+  }
+}

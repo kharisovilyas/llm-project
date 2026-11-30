@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-328",
+  "object": "chat.completion",
+  "created": 1796066499,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Деталь для устранения ошибки E-17 на оборудовании AR-999:\n\n- **Артикул:** P-1042B  \n- **Наименование:** пусковое реле  \n- **Цена:** 2630 руб.  \n- **Остаток на складе (Москва):** 3 шт.  \n\nДеталь в наличии и доступна для заказа.\n\nТеперь уточним количество, которое клиент хочет заказать. Если не указано — предложу уточнить."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1701,
+    "prompt_tokens_details": {
+      "cached_tokens": 1648
+    },
+    "completion_tokens": 129,
+    "total_tokens": 1830
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-94",
+  "object": "chat.completion",
+  "created": 1796066412,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "hIzDCSERPr1umNNmK67oPS7O5V8aWezF",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "create_service_order",
+              "arguments": "{\"model\":\"BZ-120\",\"part_id\":\"P-2054C\",\"qty\":2,\"warehouse\":\"Москва\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1420
+    },
+    "completion_tokens": 53,
+    "total_tokens": 1528
+  }
+}

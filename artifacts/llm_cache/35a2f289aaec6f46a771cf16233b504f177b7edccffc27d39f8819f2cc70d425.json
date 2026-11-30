@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-954",
+  "object": "chat.completion",
+  "created": 1796066111,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "G4qk0O9KwHDclTXeCIXLN4hCB9yQeIsO",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "search_knowledge",
+              "arguments": "{\"question\":\"Чем заменена деталь P-2110?\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 826,
+    "prompt_tokens_details": {
+      "cached_tokens": 807
+    },
+    "completion_tokens": 34,
+    "total_tokens": 860
+  }
+}

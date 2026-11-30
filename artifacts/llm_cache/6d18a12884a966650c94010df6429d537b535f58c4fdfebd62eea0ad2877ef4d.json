@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-880",
+  "object": "chat.completion",
+  "created": 1796063667,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"По какому регламенту устраняют ошибку E-17?\"\n\nСводка содержит информацию о следующем:\n- Ошибки E-16 и E-23 (не E-17).\n- Ошибки связаны с реле давления и протока.\n- Упоминается процедура SP-113.\n- Нет упоминания ошибки E-17, её кода, регламента или процедуры, связанной с ней.\n\nТаким образом, в сводке нет сведений о ошибке E-17.\n\nОтвет: 0 (так как в сводке нет информации о ошибке E-17).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 82
+    },
+    "completion_tokens": 182,
+    "total_tokens": 496
+  }
+}

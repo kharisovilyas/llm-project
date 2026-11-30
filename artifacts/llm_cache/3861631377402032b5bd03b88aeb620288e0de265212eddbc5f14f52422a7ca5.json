@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-992",
+  "object": "chat.completion",
+  "created": 1796064625,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В линейке «Арктика» чаще всего отказывает компрессор, в частности элементы серии P-2110 и P-2110B, что связано с ошибками E-11 и E-12.\",\"score\": 9 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 266,
+    "prompt_tokens_details": {
+      "cached_tokens": 90
+    },
+    "completion_tokens": 68,
+    "total_tokens": 334
+  }
+}

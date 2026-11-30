@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-216",
+  "object": "chat.completion",
+  "created": 1796066134,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Деталь для ошибки E-22 на GS-510: **P-3162 (циркуляционный насос)**\n\n- **Остаток на складе в Москве**: 5 шт.  \n- **Цена**: 40 430 руб./шт.  \n\nДеталь в наличии и не прекращена производство.\n\nТеперь уточним количество, которое клиент хочет заказать. Если не указано — нужно спросить."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1557,
+    "prompt_tokens_details": {
+      "cached_tokens": 1501
+    },
+    "completion_tokens": 110,
+    "total_tokens": 1667
+  }
+}

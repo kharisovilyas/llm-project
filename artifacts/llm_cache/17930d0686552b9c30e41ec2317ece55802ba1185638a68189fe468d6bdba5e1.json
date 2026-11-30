@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-294",
+  "object": "chat.completion",
+  "created": 1796066012,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано значение ошибки E-99 на AR-210. Ошибки, упомянутые в сводке, — E-13 и E-18, связаны с вентиляторами и деталями от поставщика «ВентПром». Ошибка E-99 не обсуждается в предоставленной информации.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 299,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens": 99,
+    "total_tokens": 398
+  }
+}

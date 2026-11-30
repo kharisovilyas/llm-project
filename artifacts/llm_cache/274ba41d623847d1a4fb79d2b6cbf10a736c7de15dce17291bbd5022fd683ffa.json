@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-929",
+  "object": "chat.completion",
+  "created": 1796064784,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны данные о отказах по моделям линейки «Бриз». Отказов вообще не зафиксировано. Следовательно, невозможно определить, у какой модели больше всего отказов.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 217,
+    "prompt_tokens_details": {
+      "cached_tokens": 80
+    },
+    "completion_tokens": 66,
+    "total_tokens": 283
+  }
+}

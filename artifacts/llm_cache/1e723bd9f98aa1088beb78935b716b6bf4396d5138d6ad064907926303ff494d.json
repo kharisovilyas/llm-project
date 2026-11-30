@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-857",
+  "object": "chat.completion",
+  "created": 1796066435,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке отсутствуют сведения об ошибке E-17 на оборудовании AR-999. Ошибка E-17 не упоминается в предоставленной информации.\", \"score\": 0 }",
+        "reasoning": "Вопрос: Обзор ошибки E-17 на оборудовании AR-999.\n\nСводка не содержит никаких сведений об ошибке E-17. В ней упоминаются только ошибки E-20 и другие компоненты, связанные с вентилятором и нагревателем оттайки. Нет информации о ошибке E-17, ни по моделям, ни по оборудованию AR-999.\n\nСледовательно, полезность ответа — 0.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 294,
+    "prompt_tokens_details": {
+      "cached_tokens": 84
+    },
+    "completion_tokens": 188,
+    "total_tokens": 482
+  }
+}

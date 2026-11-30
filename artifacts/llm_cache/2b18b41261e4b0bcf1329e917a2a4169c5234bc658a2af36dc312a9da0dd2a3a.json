@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-617",
+  "object": "chat.completion",
+  "created": 1796066203,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "В базе данных отсутствует информация о частоте отказов по моделям линейки «Бриз». Показатель FAILED равен 0, что означает, что в сводках не содержится данные о количестве отказов по моделям. Следовательно, невозможно определить, у какой модели линейки «Бриз» больше всего отказов."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1535,
+    "prompt_tokens_details": {
+      "cached_tokens": 866
+    },
+    "completion_tokens": 93,
+    "total_tokens": 1628
+  }
+}

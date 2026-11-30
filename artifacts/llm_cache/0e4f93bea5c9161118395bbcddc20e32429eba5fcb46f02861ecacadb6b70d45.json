@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-427",
+  "object": "chat.completion",
+  "created": 1796064697,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"В сводке не указано, какой узел чаще всего отказывает в линейке «Гольфстрим». Отказов и частых неисправностей не зафиксировано. Показатель FAILED = 0. Следовательно, данные не содержат информации о частых отказах или деталях замены узлов.\",\n  \"score\": 3\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 237,
+    "prompt_tokens_details": {
+      "cached_tokens": 92
+    },
+    "completion_tokens": 95,
+    "total_tokens": 332
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-486",
+  "object": "chat.completion",
+  "created": 1796064602,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не содержится информация о деталях, поставщиках или ошибках E-14 на AR-320. Ошибки, коды и детали не указаны, а также отсутствуют сведения о компонентах или поставщиках. Следовательно, невозможно определить, какая деталь нужна при ошибке E-14.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 226,
+    "prompt_tokens_details": {
+      "cached_tokens": 105
+    },
+    "completion_tokens": 105,
+    "total_tokens": 331
+  }
+}

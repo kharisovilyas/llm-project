@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-571",
+  "object": "chat.completion",
+  "created": 1796064619,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"Часто отказывают вентиляторы: E-13 (вентилятор конденсатора) и E-18 (вентилятор испарителя). Наиболее частый отказ — E-13 (вес 11), что делает его самым частым по частоте отказов.\",\"score\": 9 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 90
+    },
+    "completion_tokens": 87,
+    "total_tokens": 389
+  }
+}

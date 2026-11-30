@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-216",
+  "object": "chat.completion",
+  "created": 1796063730,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Кто поставляет деталь P-3062C?\"\n\nСводка сервисного графа содержит информацию о деталях, таких как P-1118B → P-1118, P-2054B → P-2054C. Также упоминаются детали P-1118 и P-2057C, но **нет упоминания детали P-3062C**.\n\nСледовательно, в сводке **нет сведений** о детали P-3062C, и, соответственно, **нет информации о поставщике** этой детали.\n\nОтвет: 0 (так как в сводке нет данных по вопросу).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "prompt_tokens_details": {
+      "cached_tokens": 84
+    },
+    "completion_tokens": 195,
+    "total_tokens": 530
+  }
+}

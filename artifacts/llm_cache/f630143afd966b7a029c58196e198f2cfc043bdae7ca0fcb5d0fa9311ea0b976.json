@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-65",
+  "object": "chat.completion",
+  "created": 1796063657,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "В сводке указаны ошибки E-14 и E-21, а также упоминается модель GS-510 и узлы: датчик температуры и реле давления. Однако в тексте **нет упоминания о коде E-17**, ни о регламенте, по которому устраняют ошибку E-17.\n\nСледовательно, в сводке **нет сведений** по вопросу о регламенте устранения ошибки E-17.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 339,
+    "prompt_tokens_details": {
+      "cached_tokens": 88
+    },
+    "completion_tokens": 147,
+    "total_tokens": 486
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-966",
+  "object": "chat.completion",
+  "created": 1796066071,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Сколько стоит деталь P-9999?\"\n\nСводка содержит информацию о деталях: P-1010, P-1110, P-2010, P-2110, P-2110B, P-3010, P-3110.  \nНо **нет упоминания детали P-9999** ни в списке, ни в цене, ни в других сведениях.\n\nСледовательно, в сводке **нет сведений** о стоимости детали P-9999.\n\nОтвет: 0 (по шкале от 0 до 10).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 258,
+    "prompt_tokens_details": {
+      "cached_tokens": 82
+    },
+    "completion_tokens": 181,
+    "total_tokens": 439
+  }
+}

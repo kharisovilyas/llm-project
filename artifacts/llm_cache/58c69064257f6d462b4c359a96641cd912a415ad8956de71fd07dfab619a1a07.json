@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-406",
+  "object": "chat.completion",
+  "created": 1796063951,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны детали для замены при ошибке E-17 на AR-210. Отсутствуют сведения о процедурах, отказах, деталях или связях. Показатель FAILED равен 0, что свидетельствует об отсутствии фрагментов с отказами. Следовательно, по сводке невозможно определить, какую деталь заказать.\",\"score\": 0}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 104
+    },
+    "completion_tokens": 113,
+    "total_tokens": 353
+  }
+}

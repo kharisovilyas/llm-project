@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-171",
+  "object": "chat.completion",
+  "created": 1796064671,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке указаны частые отказы E-13 (вентилятор конденсатора) и E-18 (вентилятор испарителя). Узел E-13 чаще всего отказывает, так как он имеет больший вес (11) по сравнению с E-18 (вес 7). Следовательно, наиболее часто отказывает узел E-13.\",\"score\": 9 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "prompt_tokens_details": {
+      "cached_tokens": 91
+    },
+    "completion_tokens": 108,
+    "total_tokens": 411
+  }
+}

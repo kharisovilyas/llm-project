@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-253",
+  "object": "chat.completion",
+  "created": 1796066195,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Для устранения ошибки E-14 на оборудовании AR-320 требуется деталь с артикулом **P-1118**, которая является датчиком температуры.\n\nЕсли нужно — уточню количество или оформлю сервисный заказ."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1261,
+    "prompt_tokens_details": {
+      "cached_tokens": 872
+    },
+    "completion_tokens": 66,
+    "total_tokens": 1327
+  }
+}

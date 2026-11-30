@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-971",
+  "object": "chat.completion",
+  "created": 1796063904,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, какая деталь заказывать при ошибке E-17 на AR-210. Сводка содержит сведения только об ошибках E-11 и E-12, связанных с компрессором, и деталях, таких как P-2110B и P-2110. Ошибка E-17 не упоминается. Следовательно, по заданной сводке ответ не может быть определён.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 265,
+    "prompt_tokens_details": {
+      "cached_tokens": 89
+    },
+    "completion_tokens": 129,
+    "total_tokens": 394
+  }
+}

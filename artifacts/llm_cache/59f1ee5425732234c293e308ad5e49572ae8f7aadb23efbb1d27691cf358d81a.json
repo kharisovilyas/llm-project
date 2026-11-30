@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-337",
+  "object": "chat.completion",
+  "created": 1796066107,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Ошибка E-22 указывает на отказ **циркуляционного насоса**, а конкретно — на деталь с артикулом **P-3062**, так как:\n\n- Ошибка E-22 напрямую связана с отказом циркуляционного насоса.\n- Деталь P-3062B заменяется на P-3062, и P-3062 является типом циркуляционного насоса.\n- Узлы GS-410, GS-420 и GS-520 связаны с отказом циркуляционного насоса, но сама деталь, на которую указывает ошибка, — это P-3062.\n\n✅ **Ответ: P-3062**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2205,
+    "prompt_tokens_details": {
+      "cached_tokens": 862
+    },
+    "completion_tokens": 185,
+    "total_tokens": 2390
+  }
+}

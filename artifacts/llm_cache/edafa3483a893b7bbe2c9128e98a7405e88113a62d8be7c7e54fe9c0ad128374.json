@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-731",
+  "object": "chat.completion",
+  "created": 1796066067,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке нет сведений о стоимости детали P-9999.\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Сколько стоит деталь P-9999?\"\n\nСводка сервисного графа содержит информацию о деталях, таких как P-1046, P-1014, P-1114 и др., но **нет упоминания детали P-9999**. Также в сводке не указаны цены на детали.\n\nСледовательно, в сводке **отсутствуют сведения** о стоимости детали P-9999.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 294,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens": 157,
+    "total_tokens": 451
+  }
+}

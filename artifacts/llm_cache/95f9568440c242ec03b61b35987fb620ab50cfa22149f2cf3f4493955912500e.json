@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-921",
+  "object": "chat.completion",
+  "created": 1796063742,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"Поставщик детали P-3062C не указан в сводке. В сводке упомянуты детали P-3066, но не P-3062C. Поставщик указан только для группы деталей, включая P-3066, и это не относится к P-3062C.\", \"score\": 2 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 310,
+    "prompt_tokens_details": {
+      "cached_tokens": 78
+    },
+    "completion_tokens": 98,
+    "total_tokens": 408
+  }
+}

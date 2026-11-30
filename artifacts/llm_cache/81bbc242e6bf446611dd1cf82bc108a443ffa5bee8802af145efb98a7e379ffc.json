@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-837",
+  "object": "chat.completion",
+  "created": 1796064893,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не содержится информация о ошибке E-17 на AR-210, а также отсутствуют сведения о деталях, наличии на складе в Казани и стоимости. Сводка упоминает ошибки E-20 и отказы в вентиляторе и нагревателе оттайки, но не охватывает ошибку E-17 для модели AR-210. Следовательно, по заданным вопросам ответ не может быть дан на основе имеющейся сводки.\",\"score\": 0}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 312,
+    "prompt_tokens_details": {
+      "cached_tokens": 102
+    },
+    "completion_tokens": 139,
+    "total_tokens": 451
+  }
+}

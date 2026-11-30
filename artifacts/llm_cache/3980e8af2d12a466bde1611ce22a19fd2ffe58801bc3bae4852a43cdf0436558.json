@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-191",
+  "object": "chat.completion",
+  "created": 1796063837,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"answer\": \"0\", \"score\": 0}",
+        "reasoning": "Оценка полезности ответа:\n\nВопрос: \"Чем заменена деталь P-2110?\"\n\nВ сводке указаны детали, которые заменяются: P-1022, P-1122, P-2022, P-2122, P-3022, P-3122, P-3126B.\n\nЗамечаем, что в списке нет детали P-2110. Следовательно, в сводке нет информации о замене детали P-2110.\n\nТаким образом, ответ должен быть 0, так как в сводке отсутствуют сведения по этой детали.\n\nПолезность ответа: 0 (так как вопрос не может быть ответен на основе имеющейся информации).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 311,
+    "prompt_tokens_details": {
+      "cached_tokens": 80
+    },
+    "completion_tokens": 232,
+    "total_tokens": 543
+  }
+}

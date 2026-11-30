@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-33",
+  "object": "chat.completion",
+  "created": 1796066496,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Для устранения ошибки E-17 на оборудовании AR-999 необходимо заменить пусковое реле на деталь с артикулом **P-1042B**.\n\nДалее проверим наличие и цену детали на складе.\n\n",
+        "tool_calls": [
+          {
+            "id": "FdJcVjFwlLJ9DkLJJ3kEoDKvyyDzuPGs",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "check_stock",
+              "arguments": "{\"part_id\":\"P-1042B\",\"warehouse\":\"Москва\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1477,
+    "prompt_tokens_details": {
+      "cached_tokens": 948
+    },
+    "completion_tokens": 100,
+    "total_tokens": 1577
+  }
+}

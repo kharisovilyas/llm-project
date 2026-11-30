@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-43",
+  "object": "chat.completion",
+  "created": 1796066239,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"детали из руководств линейки «Бриз» сняты с производства\"\n\nСводка сервисного графа содержит информацию только о линейке «Гольфстрим» и моделях GS-410, GS-420, GS-520. В ней **нет упоминаний о линейке «Бриз»** или о снятии деталей из руководств этой линейки с производства.\n\nСледовательно, в сводке **отсутствуют сведения** по вопросу о линейке «Бриз».\n\nОценка полезности ответа: 0 (так как в сводке нет相关信息).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 355,
+    "prompt_tokens_details": {
+      "cached_tokens": 83
+    },
+    "completion_tokens": 185,
+    "total_tokens": 540
+  }
+}

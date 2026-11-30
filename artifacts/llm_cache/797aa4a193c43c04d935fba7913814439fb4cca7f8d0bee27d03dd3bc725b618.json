@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-998",
+  "object": "chat.completion",
+  "created": 1796064783,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны данные о частоте отказов в линейке «Бриз». Все упомянутые модели и отказы относятся к линейке «Гольфстрим». Следовательно, в сводке нет сведений о моделях линейки «Бриз» и их отказах.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 80
+    },
+    "completion_tokens": 95,
+    "total_tokens": 447
+  }
+}

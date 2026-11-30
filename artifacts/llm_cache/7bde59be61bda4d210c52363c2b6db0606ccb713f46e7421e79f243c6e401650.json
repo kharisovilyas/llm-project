@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-426",
+  "object": "chat.completion",
+  "created": 1796066088,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "В базе знаний не найдено информацию о регламенте устранения ошибки E-17. Пожалуйста, уточните вопрос или предоставьте дополнительные детали."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 910,
+    "prompt_tokens_details": {
+      "cached_tokens": 869
+    },
+    "completion_tokens": 48,
+    "total_tokens": 958
+  }
+}

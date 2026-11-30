@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-898",
+  "object": "chat.completion",
+  "created": 1796066409,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Артикул детали для устранения ошибки E-20 на модели BZ-120:\n\n1. Ошибка E-20 указывает на нагреватель оттайки.  \n2. Модель BZ-120 содержит деталь P-2054.  \n3. Деталь P-2054 является нагревателем оттайки.  \n4. P-2054 заменяется на P-2054B.  \n5. P-2054B заменяется на P-2054C.\n\nЦепочка замен:  \nP-2054 → P-2054B → P-2054C\n\nПоследняя деталь в цепочке замен — **P-2Т54C**\n\n**Ответ: P-2054C** ✅"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 207,
+    "prompt_tokens_details": {
+      "cached_tokens": 74
+    },
+    "completion_tokens": 202,
+    "total_tokens": 409
+  }
+}

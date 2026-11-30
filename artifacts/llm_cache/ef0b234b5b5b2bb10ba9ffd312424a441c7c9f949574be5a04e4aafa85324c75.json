@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-530",
+  "object": "chat.completion",
+  "created": 1796066294,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "faWym00rjZCMoZmlEquz0FVlAX3dwvx9",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "search_knowledge",
+              "arguments": "{\"question\":\"Какова цена детали узла «контроллер» для модели BZ-110?\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 837,
+    "prompt_tokens_details": {
+      "cached_tokens": 807
+    },
+    "completion_tokens": 44,
+    "total_tokens": 881
+  }
+}

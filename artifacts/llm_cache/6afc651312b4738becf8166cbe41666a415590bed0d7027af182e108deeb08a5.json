@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-126",
+  "object": "chat.completion",
+  "created": 1796066061,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны детали для замены при ошибке E-17 на AR-999. Отсутствуют сведения о процедурах, отказах, деталях или связях. Показатель FAILED равен 0, что указывает на отсутствие фрагментов с отказами. Следовательно, по сводке невозможно определить, какую деталь заказать.\",\"score\": 0}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 104
+    },
+    "completion_tokens": 108,
+    "total_tokens": 348
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-544",
+  "object": "chat.completion",
+  "created": 1796063970,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\",\"score\": 0 }",
+        "reasoning": "Вопрос: \"Какую деталь заказать при ошибке E-22 на GS-510?\"\n\nСводка содержит информацию о:\n- Ошибках E-14 и E-21 (но не E-22)\n- Деталях: P-1118, P-2054C\n- Узлах: датчик температуры, реле давления\n- Связи FAILED: GS-510 → датчик температуры, реле давления\n- Частота отказов: датчик температуры (2), GS-510 (2)\n\nНо в сводке **нет упоминания ошибки E-22**. Следовательно, нет данных о детали, которая решает ошибку E-22.\n\nТаким образом, ответ на вопрос не может быть дан на основе сводки.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 89
+    },
+    "completion_tokens": 231,
+    "total_tokens": 571
+  }
+}

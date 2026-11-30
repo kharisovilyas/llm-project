@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-449",
+  "object": "chat.completion",
+  "created": 1796066062,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны детали по ошибке E-17 или процедуры замены деталей. Отсутствует информация о частых отказах, деталях замены и связях с ошибками. Следовательно, невозможно определить, какую деталь заказать при ошибке E-17 на AR-999.\",\"score\": 2}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "prompt_tokens_details": {
+      "cached_tokens": 104
+    },
+    "completion_tokens": 94,
+    "total_tokens": 329
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-879",
+  "object": "chat.completion",
+  "created": 1796066352,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"В сводке не содержится информация о деталях узла «контроллер» или о деталях оборудования в целом. Отсутствуют данные по отказам, заменам, ошибкам или характеристикам конкретных деталей узла. Система описана как стабильная, но без детализации по компонентам. Вывод: не указаны детали узла «контроллер».\",\n  \"score\": 0\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 221,
+    "prompt_tokens_details": {
+      "cached_tokens": 84
+    },
+    "completion_tokens": 119,
+    "total_tokens": 340
+  }
+}

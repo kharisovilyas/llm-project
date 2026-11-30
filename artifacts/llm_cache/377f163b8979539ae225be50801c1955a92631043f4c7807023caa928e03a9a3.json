@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-741",
+  "object": "chat.completion",
+  "created": 1796066603,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Деталь узла «контроллер» для модели BZ-110 — это P-2022, так как:\n\n1. BZ-110 -HAS_PART-> P-2022  \n2. P-2022 -IS_A-> контроллер  \n\nСледовательно, деталь «контроллер» в модели BZ-110 — это P-2022.\n\nОднако в предоставленных данных **не указано**, сколько стоит деталь P-2022 (или стоимость контроллера).  \n\nСледовательно, **в базе знаний не найдено** стоимость детали.\n\n**Ответ: в базе знаний не найдено.**"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 137,
+    "prompt_tokens_details": {
+      "cached_tokens": 74
+    },
+    "completion_tokens": 169,
+    "total_tokens": 306
+  }
+}

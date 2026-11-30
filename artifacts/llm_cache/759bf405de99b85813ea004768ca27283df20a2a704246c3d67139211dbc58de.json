@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-277",
+  "object": "chat.completion",
+  "created": 1796064667,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "В линейке «Арктика» чаще всего отказывает **вентилятор конденсатора (E-13)**, что делает его самым частым по частоте отказов.  \n\n**Код узла:** E-13 (вес 11)"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 66,
+    "total_tokens": 422
+  }
+}

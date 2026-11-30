@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-925",
+  "object": "chat.completion",
+  "created": 1796064663,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"В сводке не указано, какой узел чаще всего отказывает в линейке «Арктика». Отказов и частоты отказов не зафиксированы, показатель FAILED равен 0, и отсутствуют данные по статистике по частоте отказов или деталям узлов.\",\n  \"score\": 0\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "prompt_tokens_details": {
+      "cached_tokens": 105
+    },
+    "completion_tokens": 92,
+    "total_tokens": 333
+  }
+}

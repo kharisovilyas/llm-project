@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-960",
+  "object": "chat.completion",
+  "created": 1796063785,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"В какую линейку входит модель BZ-210?\"\n\nСводка сервисного графа содержит информацию о:\n- ошибках (E-15, E-24)\n- узлах (контроллер)\n- деталях (P-1022 и др.)\n- процедуре (SP-106)\n- поставщике (АвтоматикаСевер)\n- количестве отказов по типам\n- основных отказах — в контроллере\n\nНо **нет упоминания модели BZ-210**, её линейки, серии или категории.\n\nСледовательно, в сводке **отсутствуют сведения** о линейке, в которую входит модель BZ-210.\n\nОтвет: 0\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 83
+    },
+    "completion_tokens": 213,
+    "total_tokens": 527
+  }
+}

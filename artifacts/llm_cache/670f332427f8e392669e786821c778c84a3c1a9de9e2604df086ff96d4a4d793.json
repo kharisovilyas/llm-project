@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-903",
+  "object": "chat.completion",
+  "created": 1796066033,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Ошибка E-99 на AR-210 не упоминается в сводке. Отсутствуют данные о процедурах, отказах или связях, связанных с этой ошибкой. Система не выявила неисправностей, и нет сведений о частых отказах или деталях замены. Следовательно, по имеющимся данным невозможно определить значение ошибки E-99."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 749,
+    "prompt_tokens_details": {
+      "cached_tokens": 1
+    },
+    "completion_tokens": 103,
+    "total_tokens": 852
+  }
+}

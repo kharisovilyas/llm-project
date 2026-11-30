@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-626",
+  "object": "chat.completion",
+  "created": 1796066018,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"Ошибка E-99 в сервисном графе не указана. В сводке присутствуют только ошибки E-16 и E-23, связанные с реле давления и протока. Ошибка E-99 не обозначена в предоставленной информации.\",\n  \"score\": 5\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 313,
+    "prompt_tokens_details": {
+      "cached_tokens": 81
+    },
+    "completion_tokens": 85,
+    "total_tokens": 398
+  }
+}

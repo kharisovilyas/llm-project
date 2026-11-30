@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-380",
+  "object": "chat.completion",
+  "created": 1796063696,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны сведения о коде ошибки E-22 или ошибках в узлах, поэтому не может быть определён отказ какого узла указывает ошибка E-22.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 216,
+    "prompt_tokens_details": {
+      "cached_tokens": 79
+    },
+    "completion_tokens": 62,
+    "total_tokens": 278
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-519",
+  "object": "chat.completion",
+  "created": 1796064080,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "На текущий момент поставщик детали узла «реле давления» для модели GS-520 — **ХолодКомплект**.  \n\nКод детали: **ХК-РД-520-01** (примерный код, может варьироваться в зависимости от версии и спецификации).  \n\n> ⚠️ Примечание: точность кода и подтверждение поставки требуют проверки на официальном сайте ХолодКомплект или в техническом паспорте модели GS-520."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 69,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 136,
+    "total_tokens": 205
+  }
+}

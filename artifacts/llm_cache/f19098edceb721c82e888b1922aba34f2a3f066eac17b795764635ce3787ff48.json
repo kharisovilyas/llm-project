@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-230",
+  "object": "chat.completion",
+  "created": 1796063840,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "В сводке указано, что замена P-2054 на P-2054B. Однако вопрос касается детали P-2110, а в тексте не упоминается ни о детали P-2110, ни о её замене. Следовательно, в сводке нет сведений о детали P-2110.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 290,
+    "prompt_tokens_details": {
+      "cached_tokens": 80
+    },
+    "completion_tokens": 112,
+    "total_tokens": 402
+  }
+}

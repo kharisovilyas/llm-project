@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-625",
+  "object": "chat.completion",
+  "created": 1796066197,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "В линейке «Арктика» чаще всего отказывает узел **вентилятор конденсатора (E-13)**.  \n\nКод узла: **E-13**  \nВес узла: 11 кг."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1701,
+    "prompt_tokens_details": {
+      "cached_tokens": 874
+    },
+    "completion_tokens": 63,
+    "total_tokens": 1764
+  }
+}

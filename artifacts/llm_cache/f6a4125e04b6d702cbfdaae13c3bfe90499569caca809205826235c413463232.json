@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-510",
+  "object": "chat.completion",
+  "created": 1796064016,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, кто поставляет деталь узла «реле давления» для модели GS-520. Сводка содержит сведения о пусковых реле и датчиках температуры, но не упоминает модель GS-520 или деталь «реле давления».\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 91,
+    "total_tokens": 416
+  }
+}

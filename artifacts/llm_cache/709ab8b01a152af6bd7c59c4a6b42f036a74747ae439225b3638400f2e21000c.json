@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-942",
+  "object": "chat.completion",
+  "created": 1796063739,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке нет сведений о детали P-3062C и её поставщике.\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Кто поставляет деталь P-3062C?\"\n\nСводка сервисного графа содержит информацию о частых отказах, моделях, кодах ошибок и заменах деталей, но **нет упоминания детали P-3062C**, ни о её поставщике, ни о её наличии в списке.\n\nВ сводке упоминается только замена P-2054 на P-2054B — это не относится к P-3062C.\n\nСледовательно, в сводке **нет сведений** о детали P-3062C и её поставщике.\n\nОтвет: 0 (полезность = 0)\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 291,
+    "prompt_tokens_details": {
+      "cached_tokens": 84
+    },
+    "completion_tokens": 216,
+    "total_tokens": 507
+  }
+}

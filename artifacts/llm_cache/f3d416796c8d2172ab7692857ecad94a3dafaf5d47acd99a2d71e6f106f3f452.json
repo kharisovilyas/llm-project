@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-520",
+  "object": "chat.completion",
+  "created": 1796066079,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Сколько стоит деталь P-9999?\"\n\nСводка сервисного графа содержит информацию о деталях, таких как P-3062, P-3062B, P-3062C, P-3162. В ней **нет упоминания детали P-9999**.\n\nСледовательно, в сводке отсутствуют сведения о стоимости детали P-9999.\n\nОценка полезности ответа: 0 (так как в сводке нет данных о данной детали).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 348,
+    "prompt_tokens_details": {
+      "cached_tokens": 83
+    },
+    "completion_tokens": 159,
+    "total_tokens": 507
+  }
+}

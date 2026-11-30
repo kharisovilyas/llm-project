@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-490",
+  "object": "chat.completion",
+  "created": 1796063694,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"Ошибка E-22 не указана в сводке. В сводке указаны только ошибки E-16 и E-23, связанные с реле давления и реле протока соответственно. Ошибка E-22 отсутствует в предоставленной информации.\",\n  \"score\": 5\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 311,
+    "prompt_tokens_details": {
+      "cached_tokens": 79
+    },
+    "completion_tokens": 84,
+    "total_tokens": 395
+  }
+}

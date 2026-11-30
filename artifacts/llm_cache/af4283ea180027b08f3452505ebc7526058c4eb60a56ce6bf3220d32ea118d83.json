@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-612",
+  "object": "chat.completion",
+  "created": 1796064548,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"При ошибке E-14 на AR-320 нужна деталь от поставщика «ВентПром», так как ошибки связаны с вентиляторами и деталями от этого поставщика. В сводке не указано конкретное название детали для ошибки E-14, но упоминаются вентиляторы как ключевые компоненты, связанные с поставщиком «ВентПром».\",\"score\": 7 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "prompt_tokens_details": {
+      "cached_tokens": 94
+    },
+    "completion_tokens": 121,
+    "total_tokens": 427
+  }
+}
