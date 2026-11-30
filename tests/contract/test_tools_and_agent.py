@@ -223,6 +223,18 @@ def test_answer_with_an_invented_price_is_sent_back_for_correction():
     assert len(llm.requests) == 3 and result.answer == "Цена 2630 руб." and not result.refused
 
 
+@pytest.mark.parametrize("invented", ["999,99 ₽", "999.99 руб.", "2 630,50 руб."])
+def test_decimal_price_is_checked_against_the_erp_result(invented):
+    tools = Tools()
+    corrected = "Цена 2\u202f630,00 ₽."
+    llm = FakeLLM([call("get_price", part_id="P-1042B"), f"Цена {invented}", corrected])
+
+    result = run_agent("Сколько стоит P-1042B?", llm, tools.as_dict())
+
+    assert len(llm.requests) == 3
+    assert result.answer == corrected and not result.refused
+
+
 def test_answer_that_stays_invented_becomes_a_refusal():
     tools = Tools()
     llm = FakeLLM(

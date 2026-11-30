@@ -3,6 +3,7 @@
 import json
 import re
 from collections.abc import Callable
+from decimal import Decimal
 
 from assistant.agent.tools import TOOL_SCHEMAS
 from assistant.infra.erp_client import ErpUnavailable
@@ -19,7 +20,7 @@ SYSTEM = (
     "Если клиент не назвал количество, уточни его. Отвечай по результатам инструментов. "
     "Цены указывай в рублях, остатки в штуках. Различай отсутствие данных и нулевой остаток."
 )
-NUMBER = r"(?<![\w.,-])(?:\d{1,3}(?:[ \xa0\u202f]\d{3})+|\d+)(?!\d)"
+NUMBER = r"(?<![\w.,-])-?(?:\d{1,3}(?:[ \xa0\u202f]\d{3})+|\d+)(?:[.,]\d+)?(?!\d)"
 MEASURE = re.compile(rf"({NUMBER})\s*(руб|₽|шт|единиц)", re.I)
 ORDER_ID = re.compile(r"\bSO-\d+\b", re.I)
 
@@ -67,7 +68,8 @@ def _grounded(text: str, codes: set[str], steps: list[ToolStep]) -> bool:
         return False
     for number, unit in MEASURE.findall(text):
         field = "price_rub" if unit.lower() in {"руб", "₽"} else "qty"
-        if not any(str(r.get(field)) == "".join(number.split()) for r in results):
+        amount = Decimal("".join(number.split()).replace(",", "."))
+        if not any(r.get(field) == amount for r in results):
             return False
     return True
 
