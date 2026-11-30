@@ -112,6 +112,15 @@ def test_search_knowledge_returns_answer_facts_and_sources(kb, erp):
     assert "bulletin_SB-2025-03.md" in result["sources"] and any("P-1042B" in fact for fact in result["facts"])
 
 
+@pytest.mark.parametrize("name", ["search_knowledge", "summarize_topic"])
+@pytest.mark.parametrize("question", [None, "", " \t\n"], ids=["null", "empty", "whitespace"])
+def test_search_tools_reject_empty_questions_without_calling_the_model(kb, erp, name, question):
+    llm = FakeLLM([])
+    result = build_tools(kb, llm, erp)[name](question=question)
+    assert result.keys() == {"error"} and result["error"]
+    assert not llm.requests
+
+
 def test_agent_chains_knowledge_search_and_erp(kb):
     tools = Tools()
     llm = FakeLLM(
