@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-255",
+  "object": "chat.completion",
+  "created": 1796064481,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"В каких моделях установлена деталь P-1046, снятая с производства?\"\n\nСводка содержит информацию о деталях: P-1010, P-1110, P-2010, P-2110, P-2110B, P-3010, P--3110.  \nНо в списке **нет детали P-1046**.\n\nСледовательно, в сводке **нет сведений** о детали P-1046, ни о её установке в моделях, ни о том, что она снята с производства.\n\nОтвет: 0 (так как в сводке отсутствуют сведения по вопросу).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 269,
+    "prompt_tokens_details": {
+      "cached_tokens": 93
+    },
+    "completion_tokens": 201,
+    "total_tokens": 470
+  }
+}

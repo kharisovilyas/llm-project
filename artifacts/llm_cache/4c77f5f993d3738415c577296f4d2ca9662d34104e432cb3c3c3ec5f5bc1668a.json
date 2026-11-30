@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-655",
+  "object": "chat.completion",
+  "created": 1796064624,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Какой узел чаще всего отказывает в линейке «Арктика»?\"\n\nСводка говорит о частых отказах в линейке «Гольфстрим» и модели «GS-510», а не в линейке «Арктика». В тексте нет упоминания линейки «Арктика» вообще.\n\nСледовательно, в сводке нет сведений о частых отказах в линейке «Арктика».\n\nОтвет: 0 (так как в сводке нет информации о линейке «Арктика»).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 90
+    },
+    "completion_tokens": 169,
+    "total_tokens": 510
+  }
+}

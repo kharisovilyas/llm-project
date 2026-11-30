@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-71",
+  "object": "chat.completion",
+  "created": 1796064553,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"Деталь P-2054C нужна при ошибке E-14 на AR-320, так как в сводке указано, что ошибки E-14 и E-21 связаны с датчиком температуры и реле давления, а в связи с GS-510 и кодами E-14, E-21 указаны детали P-1118 и P-2054C. Однако в сводке не указано, что AR-320 относится к линейке GS-510 или что ошибка E-14 на AR-320 связана с этими узлами. Следовательно, по имеющимся данным нельзя однозначно определить поставщика детали для AR-320 при ошибке E-14.\",\n  \"score\": 4\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 345,
+    "prompt_tokens_details": {
+      "cached_tokens": 94
+    },
+    "completion_tokens": 217,
+    "total_tokens": 562
+  }
+}

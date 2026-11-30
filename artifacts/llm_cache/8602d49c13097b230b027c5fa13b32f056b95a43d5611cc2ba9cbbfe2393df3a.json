@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-41",
+  "object": "chat.completion",
+  "created": 1796063766,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке нет информации о модели BZ-210, поэтому не может быть определена линейка, в которую она входит.\", \"score\": 0 }",
+        "reasoning": "Вопрос: В какую линейку входит модель BZ-210?\n\nСводка сервисного графа содержит информацию о линейках AR-310, AR-210, AR-220, AR-320. В ней нет упоминания модели BZ-210.\n\nМодель BZ-210 не упоминается в сводке. Следовательно, в сводке нет сведений о линейке, в которую входит модель BZ-210.\n\nПолезность ответа: 0 (так как в сводке нет информации о модели BZ-210).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 208,
+    "total_tokens": 525
+  }
+}

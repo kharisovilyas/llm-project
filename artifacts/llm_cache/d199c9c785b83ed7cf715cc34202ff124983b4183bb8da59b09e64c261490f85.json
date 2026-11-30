@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-128",
+  "object": "chat.completion",
+  "created": 1796063710,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, на какой узел указывает ошибка E-22. Ошибка не зафиксирована, отказов нет, данные не содержат кодов ошибок или частоты отказов.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 217,
+    "prompt_tokens_details": {
+      "cached_tokens": 95
+    },
+    "completion_tokens": 61,
+    "total_tokens": 278
+  }
+}

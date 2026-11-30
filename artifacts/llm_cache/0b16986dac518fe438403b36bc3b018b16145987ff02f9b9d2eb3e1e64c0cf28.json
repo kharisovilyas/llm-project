@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-834",
+  "object": "chat.completion",
+  "created": 1796064832,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны детали из линейки «Бриз», которые сняты с производства. Сводка содержит сведения только о частых отказах реле давления и протока, связанных с определёнными деталями (P-1026, P-1126, P-2026, P-2126, P-3026, P-3066, P-3126, P-3166), но не указывает на снятие с производства каких-либо деталей из линейки «Бриз». Следовательно, по данному вопросу в сводке нет сведений.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 85
+    },
+    "completion_tokens": 174,
+    "total_tokens": 491
+  }
+}

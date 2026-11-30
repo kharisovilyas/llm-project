@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-656",
+  "object": "chat.completion",
+  "created": 1796063683,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Ошибка E-22 не упомянута в сводке. В сводке указаны только ошибки E-13 и E-18, связанные с вентиляторами конденсатора и испарителя. Нет никаких сведений о ошибке E-22.\n\nСледовательно, в сводке отсутствуют данные по ошибке E-22.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 297,
+    "prompt_tokens_details": {
+      "cached_tokens": 85
+    },
+    "completion_tokens": 115,
+    "total_tokens": 412
+  }
+}

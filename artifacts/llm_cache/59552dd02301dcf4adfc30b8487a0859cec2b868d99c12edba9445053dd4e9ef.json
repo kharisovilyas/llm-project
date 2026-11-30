@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-193",
+  "object": "chat.completion",
+  "created": 1796064851,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"В сводке не содержится никакой информации о снятии деталей с производства из линейки «Бриз». Отсутствуют данные по отказам, заменам деталей или производственным изменениям.\",\n  \"score\": 0\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 242,
+    "prompt_tokens_details": {
+      "cached_tokens": 106
+    },
+    "completion_tokens": 66,
+    "total_tokens": 308
+  }
+}

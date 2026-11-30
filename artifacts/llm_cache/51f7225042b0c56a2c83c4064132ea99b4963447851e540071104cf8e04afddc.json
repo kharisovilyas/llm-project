@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-210",
+  "object": "chat.completion",
+  "created": 1796066198,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "gQEt97PTeAl5ygEhcawrMskX4MJGljit",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "summarize_topic",
+              "arguments": "{\"question\":\"Какой узел чаще всего отказывает в линейке «Гольфстрим»?\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 834,
+    "prompt_tokens_details": {
+      "cached_tokens": 822
+    },
+    "completion_tokens": 43,
+    "total_tokens": 877
+  }
+}

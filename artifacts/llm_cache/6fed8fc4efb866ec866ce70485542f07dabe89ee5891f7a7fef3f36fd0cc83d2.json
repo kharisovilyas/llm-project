@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-936",
+  "object": "chat.completion",
+  "created": 1796063687,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, на какой узел указывает ошибка E-22. Ошибка E-22 не упоминается, а только описаны ошибки E-11 и E-12, связанные с компрессором.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 261,
+    "prompt_tokens_details": {
+      "cached_tokens": 85
+    },
+    "completion_tokens": 74,
+    "total_tokens": 335
+  }
+}

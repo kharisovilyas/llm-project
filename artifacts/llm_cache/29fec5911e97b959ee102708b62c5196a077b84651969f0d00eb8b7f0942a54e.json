@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-67",
+  "object": "chat.completion",
+  "created": 1796063973,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны сведения о ошибке E-22 на GS-510. Ошибки E-11 и E-12 связаны с компрессором, но не указано, какая деталь требуется при ошибке E-22. Следовательно, по заданному вопросу ответ не может быть определён на основе имеющейся сводки.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 265,
+    "prompt_tokens_details": {
+      "cached_tokens": 89
+    },
+    "completion_tokens": 103,
+    "total_tokens": 368
+  }
+}

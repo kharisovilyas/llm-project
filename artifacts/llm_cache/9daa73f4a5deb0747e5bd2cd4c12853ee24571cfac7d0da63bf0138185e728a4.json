@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-585",
+  "object": "chat.completion",
+  "created": 1796066358,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"В сводке не содержится информация о деталях узла «контроллер» для моделей оборудования. Отсутствуют данные о частых отказах, деталях замены, отказах по линейкам, моделям или узлам, а также отсутствуют сведения о деталях узла «контроллер». Показатель FAILED равен 0, что подтверждает отсутствие неисправностей. Следовательно, в сводке отсутствуют сведения по вопросу об обзоре деталей узла «контроллер».\",\n  \"score\": 0\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 236,
+    "prompt_tokens_details": {
+      "cached_tokens": 106
+    },
+    "completion_tokens": 161,
+    "total_tokens": 397
+  }
+}

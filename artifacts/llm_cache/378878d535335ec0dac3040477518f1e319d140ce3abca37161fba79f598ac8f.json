@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-586",
+  "object": "chat.completion",
+  "created": 1796066063,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "При ошибке E-17 на AR-999 необходимо заменить пусковое реле. Рекомендуемая деталь — **P-1042B**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 564,
+    "prompt_tokens_details": {
+      "cached_tokens": 33
+    },
+    "completion_tokens": 46,
+    "total_tokens": 610
+  }
+}

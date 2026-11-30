@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-405",
+  "object": "chat.completion",
+  "created": 1796066066,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке нет информации о стоимости детали P-9999.\", \"score\": 0 }",
+        "reasoning": "В сводке не содержится никакой информации о стоимости детали P-9999. Сводка упоминает детали P-1018, P-1042, P-1042B, P-1050, P-1142, P-1150, но не упоминает деталь P-9999. Следовательно, нет данных о её стоимости.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 313,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens": 138,
+    "total_tokens": 451
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-425",
+  "object": "chat.completion",
+  "created": 1796064818,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны детали из линейки «Бриз», снятые с производства. Сводка касается только линейки «Гольфстрим» и модели «GS-510». Следовательно, по имеющимся данным ответ на вопрос о линейке «Бриз» отсутствует.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 91
+    },
+    "completion_tokens": 94,
+    "total_tokens": 436
+  }
+}

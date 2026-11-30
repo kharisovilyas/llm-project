@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-868",
+  "object": "chat.completion",
+  "created": 1796064797,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны данные о отказах по моделям линейки «Бриз». Отказов по линейкам, моделям, узлам и узлам внутри линеек — нет. Система в стабильном состоянии. Вес связи FAILED = 0 — отсутствуют отказы. Частые отказы, замены деталей и ошибки не определены. Данные не содержат кодов ошибок или частоты отказов.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 218,
+    "prompt_tokens_details": {
+      "cached_tokens": 97
+    },
+    "completion_tokens": 127,
+    "total_tokens": 345
+  }
+}

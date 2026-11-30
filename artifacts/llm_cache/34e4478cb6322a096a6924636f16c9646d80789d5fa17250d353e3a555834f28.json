@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-426",
+  "object": "chat.completion",
+  "created": 1796063879,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, чем заменена деталь P-2110.\", \"score\": 0 }",
+        "reasoning": "В сводке указано, что \"замены деталей и ошибки не указаны\", \"показатель FAILED равен 0\", \"данные не содержат статистики по частоте отказов или деталей\". Это означает, что в предоставленной сводке нет никакой информации о замене детали P-2110 или о том, на что она была заменена.\n\nСледовательно, ответ на вопрос \"Чем заменена деталь P-2110?\" не может быть получен из сводки.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 234,
+    "prompt_tokens_details": {
+      "cached_tokens": 84
+    },
+    "completion_tokens": 166,
+    "total_tokens": 400
+  }
+}

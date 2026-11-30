@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-927",
+  "object": "chat.completion",
+  "created": 1796066009,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Оформление заказа на 2 штуки детали для устранения ошибки E-20 на BZ-120, склад Москва, невозможно на основе текущей сводки, так как в ней отсутствуют сведения о деталях, связанных с ошибкой E-20, частых отказах или заменах, а также не указана связь между ошибкой и необходимыми деталями."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 184,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 100,
+    "total_tokens": 284
+  }
+}

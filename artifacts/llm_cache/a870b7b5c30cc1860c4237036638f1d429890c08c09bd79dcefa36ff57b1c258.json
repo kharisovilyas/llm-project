@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-115",
+  "object": "chat.completion",
+  "created": 1796066200,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "По имеющимся данным невозможно определить узел с наибольшей частотой отказов. В сводках не указано, какой узел чаще всего отказывает, и показатель FAILED = 0, что означает отсутствие данных о отказах."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2184,
+    "prompt_tokens_details": {
+      "cached_tokens": 876
+    },
+    "completion_tokens": 60,
+    "total_tokens": 2244
+  }
+}

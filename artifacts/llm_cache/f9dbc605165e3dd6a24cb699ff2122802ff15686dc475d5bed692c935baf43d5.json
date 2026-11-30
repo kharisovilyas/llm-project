@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-982",
+  "object": "chat.completion",
+  "created": 1796063991,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"answer\": \"При ошибке E-22 на GS-510 необходимо заказать циркуляционный насос (деталь P-3062 или P-3062C).\", \"score\": 9}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 355,
+    "prompt_tokens_details": {
+      "cached_tokens": 83
+    },
+    "completion_tokens": 55,
+    "total_tokens": 410
+  }
+}

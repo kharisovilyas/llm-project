@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-546",
+  "object": "chat.completion",
+  "created": 1796064937,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Для устранения ошибки E-17 на AR-210 необходимо заменить пусковое реле. Наиболее вероятная деталь — **P-1042** или её обновлённая версия **P-1042B**.\n\nИнформация о наличии этой детали на складе в Казани и её стоимости отсутствует в сводке. Рекомендуется обратиться в сервисный центр для уточнения наличия и цены детали."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 192,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 123,
+    "total_tokens": 315
+  }
+}

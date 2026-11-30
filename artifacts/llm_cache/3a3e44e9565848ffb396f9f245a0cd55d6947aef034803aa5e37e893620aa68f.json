@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-264",
+  "object": "chat.completion",
+  "created": 1796066074,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Сколько стоит деталь P-9999?\"\n\nСводка содержит список деталей: P-1022, P-1122, P-2022, P-2122, P-3022, P-3122, P-3126B.\n\nДеталь P-9999 не упоминается в сводке.\n\nСледовательно, в сводке нет сведений о стоимости детали P-9999.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 310,
+    "prompt_tokens_details": {
+      "cached_tokens": 79
+    },
+    "completion_tokens": 143,
+    "total_tokens": 453
+  }
+}

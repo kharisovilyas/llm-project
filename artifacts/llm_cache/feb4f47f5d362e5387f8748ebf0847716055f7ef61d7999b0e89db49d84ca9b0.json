@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-344",
+  "object": "chat.completion",
+  "created": 1796064956,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Ошибка E-22 на GS-520 не упомянута в сводке. В сводке указаны только ошибки E-14 и E-21, а также модели GS-510, а не GS-520. Также в сводке нет информации о деталях, связанных с ошибкой E-22, или о наличии деталей на складе в Новосибирске, а также нет цен.\n\nСледовательно, в сводке отсутствуют сведения о детали для ошибки E-22 на GS-520, её наличии на складе в Новосибирске и стоимости.\n\nОтвет должен быть 0, так как в сводке нет сведений по вопросу.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 359,
+    "prompt_tokens_details": {
+      "cached_tokens": 108
+    },
+    "completion_tokens": 197,
+    "total_tokens": 556
+  }
+}

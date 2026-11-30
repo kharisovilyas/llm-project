@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-749",
+  "object": "chat.completion",
+  "created": 1796063910,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Какую деталь заказать при ошибке E-17 на AR-210?\"\n\nСводка содержит информацию о частых ошибках: E-15, E-24.  \nОшибки E-15 и E-24 связаны с контроллером.  \nСписок деталей, которые заменяются при таких ошибках: P-1022, P-1122, P-2022, P-2122, P-3022, P-3122, P-3126B.  \nОднако в сводке **нет упоминания об ошибке E-17**.\n\nСледовательно, в сводке **нет сведений** о том, какая деталь нужна при ошибке E-17.\n\nОтвет: 0 (так как в сводке отсутствуют данные по ошибке E-17).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 86
+    },
+    "completion_tokens": 240,
+    "total_tokens": 557
+  }
+}

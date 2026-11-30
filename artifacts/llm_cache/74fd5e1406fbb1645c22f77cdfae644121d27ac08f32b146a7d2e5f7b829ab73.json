@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-179",
+  "object": "chat.completion",
+  "created": 1796063937,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны сведения о ошибке E-17 на AR-210 или о деталях, которые нужно заменить при такой ошибке. Отсутствует информация о процедурах замены деталей или связанных с ней отказах. Следовательно, невозможно определить, какую деталь заказать.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "prompt_tokens_details": {
+      "cached_tokens": 105
+    },
+    "completion_tokens": 95,
+    "total_tokens": 330
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-197",
+  "object": "chat.completion",
+  "created": 1796066388,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "sFVqbFzVXqQg7d5F6h2j7VejpYPwQeIq",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "search_knowledge",
+              "arguments": "{\"question\":\"Какова цена детали P-1022 для модели BZ-110?\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1498,
+    "prompt_tokens_details": {
+      "cached_tokens": 962
+    },
+    "completion_tokens": 40,
+    "total_tokens": 1538
+  }
+}

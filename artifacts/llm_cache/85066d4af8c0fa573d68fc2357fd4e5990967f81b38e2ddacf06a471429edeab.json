@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-1",
+  "object": "chat.completion",
+  "created": 1796066293,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Деталь, необходимая для устранения ошибки E-22 на GS-520, — это **циркуляционный насос с артикулом P-3162**.\n\n**Сведения о наличии и цене:**\n- **Остаток на складе в Новосибирске:** 8 шт.\n- **Цена за штуку:** 40 430 рублей.\n\nДеталь доступна и есть на складе в Новосибирске. Если нужно, могу оформить сервисный заказ."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1782,
+    "prompt_tokens_details": {
+      "cached_tokens": 1726
+    },
+    "completion_tokens": 128,
+    "total_tokens": 1910
+  }
+}

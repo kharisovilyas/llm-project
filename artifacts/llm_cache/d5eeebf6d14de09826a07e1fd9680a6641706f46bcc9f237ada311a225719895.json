@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-599",
+  "object": "chat.completion",
+  "created": 1796064972,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны сведения о ошибке E-22, деталях, наличии на складе в Новосибирске или цене. Ошибка E-22 не упомянута, а также нет данных о деталях, складе или стоимости. Следовательно, по запросу не может быть дан ответ на основе сводки.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 315,
+    "prompt_tokens_details": {
+      "cached_tokens": 108
+    },
+    "completion_tokens": 101,
+    "total_tokens": 416
+  }
+}

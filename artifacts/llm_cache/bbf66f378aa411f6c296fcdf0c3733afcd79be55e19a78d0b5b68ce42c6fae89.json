@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-546",
+  "object": "chat.completion",
+  "created": 1796066124,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Для устранения ошибки E-17 на модели AR-210 необходимо заказать деталь **P-1042B** (замена пускового реле P-1042).\n\nДалее, чтобы оформить заказ, мне нужно знать:\n- Количество деталей (уточните, сколько единиц нужно).\n- В каком складе выполнить заказ (Москва, Санкт-Петербург, Казань, Новосибирск).\n\nПосле подтверждения этих данных я оформлю сервисный заказ."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1553,
+    "prompt_tokens_details": {
+      "cached_tokens": 871
+    },
+    "completion_tokens": 129,
+    "total_tokens": 1682
+  }
+}

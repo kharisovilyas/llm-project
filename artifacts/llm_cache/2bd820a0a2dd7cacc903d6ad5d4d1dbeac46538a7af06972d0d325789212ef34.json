@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-587",
+  "object": "chat.completion",
+  "created": 1796066326,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"Детали узла «контроллер» для моделей оборудования: P-1022, P-1122, P-2022, P-2122, P-3022, P-3122, P-3126B. Основные ошибки — E-15 и E-24 (вес связи FAILED: 11). При срабатывании этих ошибок требуется замена указанных деталей. Процедура SP-106, поставщик — АвтоматикаСевер. Число отказов: Component — 1, ErrorCode — 2, Part — 7, Procedure — 1, Supplier — 1.\",\n  \"score\": 10\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 318,
+    "prompt_tokens_details": {
+      "cached_tokens": 87
+    },
+    "completion_tokens": 183,
+    "total_tokens": 501
+  }
+}

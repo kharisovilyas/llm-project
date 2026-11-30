@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-649",
+  "object": "chat.completion",
+  "created": 1796066296,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Цепочка замен:\n\n«узел «контроллер» для модели BZ-110» → REPLACED_BY → «деталь P-2022» (по факту 1 и 2)\n\nТеперь вопрос: какова цена детали узла «контроллер» для модели BZ-110?\n\nНо в предоставленных фактах **нет информации о цене** ни для P-2022, ни для других деталей.\n\nСледовательно, **в базе знаний не найдено** данные о цене.\n\n**Ответ: в базе знаний не найдено.**"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 136,
+    "prompt_tokens_details": {
+      "cached_tokens": 74
+    },
+    "completion_tokens": 150,
+    "total_tokens": 286
+  }
+}

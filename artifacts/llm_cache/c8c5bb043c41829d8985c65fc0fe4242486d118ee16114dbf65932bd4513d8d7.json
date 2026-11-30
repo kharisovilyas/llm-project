@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-163",
+  "object": "chat.completion",
+  "created": 1796063822,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "В сводке указано, что заменена деталь P-1046 на P-1046B. Однако в тексте не упоминается ничего о детали P-2110. Сводка содержит список ключевых компонентов, включая P-2114 и P-2146, но нет информации о детали P-2110.\n\nТаким образом, в сводке нет сведений о замене детали P-2110.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 295,
+    "prompt_tokens_details": {
+      "cached_tokens": 83
+    },
+    "completion_tokens": 137,
+    "total_tokens": 432
+  }
+}

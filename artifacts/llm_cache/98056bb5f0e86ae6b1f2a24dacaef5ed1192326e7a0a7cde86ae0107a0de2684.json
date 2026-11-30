@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-454",
+  "object": "chat.completion",
+  "created": 1796064571,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Деталь какого поставщика нужна при ошибке E-14 на AR-320?\"\n\nАнализ сводки:\n- В сводке не упоминается ошибка E-14.\n- Упоминаются ошибки E-20 (связана с нагревателем оттайки), но не E-14.\n- Рассматриваются модели BZ-110, BZ-210, BZ-220, а не AR-320.\n- Нет информации о поставщиках деталей.\n- Нет связи между ошибкой E-14 и каким-либо поставщиком.\n\nСледовательно, в сводке отсутствуют сведения о ошибке E-14 на AR-3 или о поставщиках деталей.\n\nВывод: Нет данных для ответа на вопрос.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "prompt_tokens_details": {
+      "cached_tokens": 91
+    },
+    "completion_tokens": 232,
+    "total_tokens": 533
+  }
+}

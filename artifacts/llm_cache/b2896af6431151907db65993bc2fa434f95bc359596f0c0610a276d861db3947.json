@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-190",
+  "object": "chat.completion",
+  "created": 1796066494,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Обзор ошибки E-17 на оборудовании AR-999:**\n\nОшибка E-17 связана с отказом пускового реле.  \n\n**Причины ошибки:**\n- Отказ пускового реле (связь FAILED — пусковое реле, код 8; датчик температуры — код 4).\n\n**Рекомендация по устранению:**\n- Замена компонента P-1042 на P-1042B (вес 1).\n\n**Частота отказов в линейках:**\n- AR-310 — 5 случаев  \n- AR-210 — 3 случая  \n- AR-220 — 2 случая  \n- AR-320 — 3 случая  \n\n**Примечание:** Ошибки E-17 и E-19 указывают на отказы пускового реле и блока освещения."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 230,
+    "prompt_tokens_details": {
+      "cached_tokens": 35
+    },
+    "completion_tokens": 220,
+    "total_tokens": 450
+  }
+}

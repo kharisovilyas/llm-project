@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-940",
+  "object": "chat.completion",
+  "created": 1796065009,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Для ошибки E-22 на GS-520 требуется деталь P-3062 или P-3062C (варианты: P-3062/P-3062B/P-3062C/P-3162).  \n\nПо имеющимся данным:  \n- Наличие детали на складе в Новосибирске — не указано.  \n- Стоимость детали — не указана.  \n\nСледовательно, по текущим данным невозможно определить наличие на складе в Новосибирске и стоимость детали."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 201,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 142,
+    "total_tokens": 343
+  }
+}

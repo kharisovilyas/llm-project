@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-780",
+  "object": "chat.completion",
+  "created": 1796063663,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"По какому регламенту устраняют ошибку E-17?\"\n\nСводка не содержит никакой информации о коде ошибки E-17. В сводке упоминаются только ошибки E-20 и другие компоненты, связанные с вентилятором и нагревателем оттайки. Нет упоминания о коде E-17, ни о регламентах, по которым устраняют ошибки.\n\nСледовательно, в сводке отсутствуют сведения по вопросу.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 295,
+    "prompt_tokens_details": {
+      "cached_tokens": 88
+    },
+    "completion_tokens": 158,
+    "total_tokens": 453
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-367",
+  "object": "chat.completion",
+  "created": 1796063680,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"Ошибка E-22 не указана в сводке. В сводке указаны только ошибки E-17 и E-19, которые указывают на отказы пускового реле и блока освещения. Ошибка E-22 не присутствует в перечне кодов.\",\n  \"score\": 5\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 316,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens": 92,
+    "total_tokens": 408
+  }
+}

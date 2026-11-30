@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-682",
+  "object": "chat.completion",
+  "created": 1796066271,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "В базе знаний не найдено информации о деталях из руководств линейки «Бриз», которые сняты с производства. Могу помочь с другими вопросами, например, по наличию или цене конкретных деталей."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 910,
+    "prompt_tokens_details": {
+      "cached_tokens": 873
+    },
+    "completion_tokens": 62,
+    "total_tokens": 972
+  }
+}

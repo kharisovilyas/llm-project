@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-646",
+  "object": "chat.completion",
+  "created": 1796064607,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны сведения о деталях, поставщиках или ошибках E-14 на AR-320. Нет информации о процедурах замены, узлах, линейках или деталях, связанных с ошибкой E-14. Показатель FAILED равен 0, что указывает на отсутствие фрагментов с отказами. Следовательно, не может быть определена деталь и поставщик.\",\"score\": 0}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 245,
+    "prompt_tokens_details": {
+      "cached_tokens": 95
+    },
+    "completion_tokens": 128,
+    "total_tokens": 373
+  }
+}

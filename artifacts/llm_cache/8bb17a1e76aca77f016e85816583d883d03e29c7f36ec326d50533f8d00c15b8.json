@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-332",
+  "object": "chat.completion",
+  "created": 1796066075,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Сколько стоит деталь P-9999?\"\n\nСводка сервисного графа содержит информацию о частых отказах, моделях, кодах ошибок и заменах деталей, но **нет упоминания детали P-9999** ни по стоимости, ни по техническим характеристикам.\n\nВ сводке упоминается только замена P-2054 на P-2054B, но не P-9999.\n\nСледовательно, в сводке **нет сведений** о стоимости детали P-9999.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 289,
+    "prompt_tokens_details": {
+      "cached_tokens": 82
+    },
+    "completion_tokens": 164,
+    "total_tokens": 453
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-208",
+  "object": "chat.completion",
+  "created": 1796063979,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Какую деталь заказать при ошибке E-22 на GS-510?\"\n\nСводка содержит информацию о частых ошибках: E-15, E-24.  \nОшибки E-15 и E-24 связаны с контроллером.  \nСводка не упоминает ошибку E-22.  \nСписок деталей — P-1022, P-1122, P-2022, P-2122, P-3022, P-3122, P-3126B — указаны как для замены при срабатывании E-15 и E-24.  \nНет упоминания о детали для ошибки E-22.\n\nСледовательно, в сводке нет сведений о ошибке E-22.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 86
+    },
+    "completion_tokens": 225,
+    "total_tokens": 542
+  }
+}

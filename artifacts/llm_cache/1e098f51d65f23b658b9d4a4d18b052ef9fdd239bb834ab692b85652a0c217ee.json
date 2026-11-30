@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-148",
+  "object": "chat.completion",
+  "created": 1796063658,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, по какому регламенту устраняют ошибку E-17. Сводка содержит информацию только об ошибках E-11 и E-12, а не об E-17.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 264,
+    "prompt_tokens_details": {
+      "cached_tokens": 88
+    },
+    "completion_tokens": 67,
+    "total_tokens": 331
+  }
+}

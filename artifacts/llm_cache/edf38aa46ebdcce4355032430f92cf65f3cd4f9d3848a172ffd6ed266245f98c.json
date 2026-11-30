@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-279",
+  "object": "chat.completion",
+  "created": 1796066135,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "YtS7SRVubI7KW1V5DkL9b9Gzx3QOUAed",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "summarize_topic",
+              "arguments": "{\"question\":\"Кто сейчас поставляет деталь узла «реле давления» для модели GS-520?\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 837,
+    "prompt_tokens_details": {
+      "cached_tokens": 807
+    },
+    "completion_tokens": 46,
+    "total_tokens": 883
+  }
+}

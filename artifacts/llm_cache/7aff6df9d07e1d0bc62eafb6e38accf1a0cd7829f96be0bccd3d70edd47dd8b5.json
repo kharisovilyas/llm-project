@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-347",
+  "object": "chat.completion",
+  "created": 1796064744,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Оцениваем запрос: \"У какой модели линейки «Бриз» больше всего отказов?\"\n\nСводка говорит о частых отказах в линейке «Гольфстрим» и модели «GS-510». Однако в тексте не упоминается ни одна модель из линейки «Бриз». Все сведения касаются «Гольфстрим» и «GS-510», что не связано с линейкой «Бриз».\n\nСледовательно, в сводке нет сведений о моделях линейки «Бриз».\n\nОтвет: 0 (так как в сводке нет информации о моделях «Бриз»).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 337,
+    "prompt_tokens_details": {
+      "cached_tokens": 86
+    },
+    "completion_tokens": 188,
+    "total_tokens": 525
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-681",
+  "object": "chat.completion",
+  "created": 1796063818,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: \"Чем заменена деталь P-2110?\"\n\nСводка содержит информацию о замене деталей, например:\n- Замена P-1042 на P-1042B.\n\nОднако в сводке **нет упоминания детали P-2110** ни в списке деталей, ни в описании замен.\n\nСледовательно, в сводке **нет сведений** о детали P-2110 и её замене.\n\nОтвет: 0 (так как в сводке нет информации о P-2110).\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 169,
+    "total_tokens": 483
+  }
+}

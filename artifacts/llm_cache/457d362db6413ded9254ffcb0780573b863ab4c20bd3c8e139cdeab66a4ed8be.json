@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-38",
+  "object": "chat.completion",
+  "created": 1796064807,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "В сводке не содержится информация о частоте отказов по моделям линейки «Бриз». Отказов по моделям, узлам и линеек — нет. Показатель FAILED равен 0. Следовательно, невозможно определить, у какой модели линейки «Бриз» больше всего отказов."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 249,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 86,
+    "total_tokens": 335
+  }
+}

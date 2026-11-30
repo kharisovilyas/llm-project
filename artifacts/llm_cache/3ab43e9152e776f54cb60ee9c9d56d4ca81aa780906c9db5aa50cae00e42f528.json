@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-379",
+  "object": "chat.completion",
+  "created": 1796066373,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"В сводке не содержится информация о деталях узла «контроллер» или о деталях оборудования в целом. Отсутствуют данные по отказам, заменам, частоте сбоев или кодам ошибок, связанным с конкретными деталями узла. Система описана как стабильная, но без детализации по компонентам. Следовательно, полезность ответа — 0.\",\n  \"score\": 0\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 222,
+    "prompt_tokens_details": {
+      "cached_tokens": 101
+    },
+    "completion_tokens": 127,
+    "total_tokens": 349
+  }
+}

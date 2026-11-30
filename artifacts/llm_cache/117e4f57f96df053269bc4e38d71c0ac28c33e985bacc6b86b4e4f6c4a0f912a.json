@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-585",
+  "object": "chat.completion",
+  "created": 1796066419,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answer\": \"Ошибка E-17 на оборудовании AR-999 связана с отказом пускового реле. Согласно сводке, ошибки E-17 и E-19 указывают на отказы пускового реле и блока освещения. Наиболее частые случаи в линейках AR-310 (5 отказов), AR-210 (3), AR-220 (2), AR-320 (3). Для устранения ошибки E-17 рекомендуется замена компонента P-1042 на P-1042B (вес 1). Вес связи FAILED — пусковое реле (8), датчик температуры (4).\",\n  \"score\": 9\n}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 318,
+    "prompt_tokens_details": {
+      "cached_tokens": 57
+    },
+    "completion_tokens": 195,
+    "total_tokens": 513
+  }
+}

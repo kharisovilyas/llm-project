@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-352",
+  "object": "chat.completion",
+  "created": 1796066132,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Деталь, которую нужно заказать при ошибке E-22 на GS-510, — **P-3162** (циркуляционный насос).\n\nДалее проверим наличие и цену детали на складе.\n\n",
+        "tool_calls": [
+          {
+            "id": "lAcclRxuayJmOmpDjcQlMFx52lkbPIMc",
+            "index": 0,
+            "type": "function",
+            "function": {
+              "name": "check_stock",
+              "arguments": "{\"part_id\":\"P-3162\",\"warehouse\":\"Москва\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1341,
+    "prompt_tokens_details": {
+      "cached_tokens": 870
+    },
+    "completion_tokens": 91,
+    "total_tokens": 1432
+  }
+}

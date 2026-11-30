@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-92",
+  "object": "chat.completion",
+  "created": 1796066036,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указано, какая деталь требуется при ошибке E-17 на AR-999. Ошибки E-13 и E-18 связаны с вентиляторами, но E-17 не упомянута. Сводка не содержит информации о детали для ошибки E-17.\",\"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens": 91,
+    "total_tokens": 392
+  }
+}

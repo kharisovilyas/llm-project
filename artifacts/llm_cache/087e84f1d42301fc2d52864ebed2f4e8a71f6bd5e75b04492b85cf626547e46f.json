@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-924",
+  "object": "chat.completion",
+  "created": 1796063717,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Ошибка E-22 не указана в сводке. В сводке не указано, на какой конкретно узел указывает ошибка E-22. Ошибка E-22 не упоминается в списке частых ошибок (указаны только E-15 и E-24). Сводка содержит сведения только о контроллере и ошибках E-15 и E-24. Следовательно, по имеющимся данным невозможно определить, на какой узел указывает ошибка E-22."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 128,
+    "total_tokens": 494
+  }
+}

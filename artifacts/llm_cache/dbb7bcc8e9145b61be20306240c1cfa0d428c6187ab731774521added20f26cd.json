@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-470",
+  "object": "chat.completion",
+  "created": 1796063868,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке отсутствует информация о замене детали P-2110.\", \"score\": 0 }",
+        "reasoning": "В сводке указано, что \"ошибки и замены деталей не указаны\", \"данные не содержат информации о частых отказах или деталях замены\", \"система не выявила неисправностей\". Вопрос касается замены детали P-2110, но в тексте нет никакой информации о данной детали или её замене.\n\nСледовательно, в сводке отсутствуют сведения по вопросу о замене детали P-2110.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 229,
+    "prompt_tokens_details": {
+      "cached_tokens": 99
+    },
+    "completion_tokens": 164,
+    "total_tokens": 393
+  }
+}

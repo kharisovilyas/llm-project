@@ -1,0 +1,26 @@
+{
+  "id": "chatcmpl-394",
+  "object": "chat.completion",
+  "created": 1796066425,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"0\", \"score\": 0 }",
+        "reasoning": "Вопрос: Обзор ошибки E-17 на оборудовании AR-999.\n\nСводка сервисного графа содержит информацию о частых отказах в линейке «Гольфстрим» и модели «GS-510», ошибках E-14 и E-21, узлах (датчик температуры, реле давления), заменах компонентов и связи FAILED. Однако в сводке **нет упоминания об ошибке E-17** ни в кодах, ни в узлах, ни в частоте, ни в связях.\n\nСледовательно, в предоставленной сводке **отсутствуют сведения** по ошибке E-17 на оборудовании AR-999.\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 338,
+    "prompt_tokens_details": {
+      "cached_tokens": 87
+    },
+    "completion_tokens": 201,
+    "total_tokens": 539
+  }
+}

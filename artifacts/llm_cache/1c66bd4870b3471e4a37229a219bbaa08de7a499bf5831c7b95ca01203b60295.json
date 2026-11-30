@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-562",
+  "object": "chat.completion",
+  "created": 1796066030,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не содержится информация о ошибке E-99 на AR-210. Нет данных по кодам ошибок, процедурам или диагностике, связанным с узлами или линейками. Следовательно, ошибка E-99 не описана и не может быть интерпретирована на основе представленной сводки.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 238,
+    "prompt_tokens_details": {
+      "cached_tokens": 102
+    },
+    "completion_tokens": 99,
+    "total_tokens": 337
+  }
+}

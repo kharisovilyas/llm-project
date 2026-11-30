@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-364",
+  "object": "chat.completion",
+  "created": 1796064959,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{ \"answer\": \"В сводке не указаны сведения о ошибке E-22, деталях для неё, наличии на складе в Новосибирске или цене. Сводка содержит информацию только об ошибках E-11 и E-12, связанных с компрессором, и деталях P-2110B и других, но не упоминает ошибку E-22. Следовательно, по заданным вопросам ответа нет.\", \"score\": 0 }"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 284,
+    "prompt_tokens_details": {
+      "cached_tokens": 108
+    },
+    "completion_tokens": 129,
+    "total_tokens": 413
+  }
+}

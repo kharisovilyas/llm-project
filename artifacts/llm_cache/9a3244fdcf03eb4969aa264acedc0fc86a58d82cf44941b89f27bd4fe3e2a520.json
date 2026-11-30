@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-139",
+  "object": "chat.completion",
+  "created": 1796063886,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Деталь P-2110 не заменена. В сводке не указано, чем она заменена, и данные не содержат информации о заменах деталей."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 88,
+    "prompt_tokens_details": {
+      "cached_tokens": 33
+    },
+    "completion_tokens": 43,
+    "total_tokens": 131
+  }
+}
