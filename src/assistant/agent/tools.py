@@ -65,10 +65,14 @@ def build_tools(kb: KnowledgeBase, llm: LLMClient, erp: ErpClient) -> dict[str, 
     """Связывает инструменты с поиском и ERP. Повторные запросы к ERP делает агент."""
 
     def search_knowledge(question: str) -> dict:
+        if not isinstance(question, str) or not question.strip():
+            return {"error": "Введите непустой вопрос."}
         result = local_search(question, kb, llm)
         return {"answer": result.text, "facts": result.facts, "sources": result.sources, "refused": result.refused}
 
     def summarize_topic(question: str) -> dict:
+        if not isinstance(question, str) or not question.strip():
+            return {"error": "Введите непустой вопрос."}
         result = global_search(question, kb, llm)
         return {"answer": result.text, "sources": result.sources, "refused": result.refused}
 

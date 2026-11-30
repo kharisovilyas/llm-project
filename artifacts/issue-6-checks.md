@@ -1,16 +1,18 @@
 Добавлены схемы и обработчики пяти инструментов агента. Перед вызовом ERP проверяются артикул, склад, количество и код модели. Если ERP недоступна, обработчик передаёт исключение агенту, который повторяет запрос.
 
+`search_knowledge` и `summarize_topic` возвращают `error` для `None`, пустой строки и строки из пробельных символов. Проверка выполняется до поиска и вызова модели.
+
 ## Проверки
 
 - Ruff по репозиторию прошёл без замечаний.
-- Тесты инструментов — 11 из 11.
-- Тесты инструментов и агента вместе — 24 из 24. В интеграционной копии использован `agent.py` из #20 (`58b2bd7`).
+- Тесты инструментов — 17 из 17, включая шесть проверок пустого вопроса.
+- Полный прогон с `agent.py` из #20 (`58b2bd7`) — 148 тестов из 148.
 
-Локальный прогон выполнен на Windows с Python 3.13.16. В окружении проекта Ruff и тесты инструментов запускаются этими командами.
+Локальный прогон выполнен на Windows с Python 3.12.0 и FastAPI 0.115.6. Ruff и тесты инструментов запускаются этими командами.
 
 ```sh
 uv run ruff check .
-uv run pytest -q tests/contract/test_tools_and_agent.py -k "tool_schemas or build_tools or erp_tools or bad_arguments or missing_part or rejected_order or search_knowledge"
+uv run pytest -q tests/contract/test_tools_and_agent.py -k "tool_schemas or build_tools or erp_tools or bad_arguments or missing_part or rejected_order or search_knowledge or search_tools_reject_empty_questions"
 ```
 
 ## Пример с ERP
