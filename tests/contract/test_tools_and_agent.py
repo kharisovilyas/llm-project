@@ -243,6 +243,26 @@ def test_order_checks_the_whole_written_quantity(written, qty, needs_confirmatio
         assert result.pending_action is None and result.answer == "Сколько штук заказать?"
 
 
+@pytest.mark.parametrize(
+    ("request_text", "qty", "created"),
+    [
+        ("Закажи P-1042B до 900 рублей", 900, False),
+        ("Закажи P-1042B, цена 2 630 ₽", 2630, False),
+        ("Закажи P-1042B, цена 99 руб., нужно 2шт.", 99, False),
+        ("Закажи P-1042B, цена 99 руб., нужно 2шт.", 2, True),
+        ("Закажи по 12 штук P-1042B", 12, True),
+    ],
+)
+def test_confirmed_order_distinguishes_quantity_from_price(request_text, qty, created):
+    order = {**ORDER, "qty": qty}
+    tools = Tools()
+    llm = FakeLLM([call("create_service_order", **order)])
+    result = run_agent(f"{request_text} для AR-210, склад Казань.", llm, tools.as_dict(), confirm=True)
+    assert tools.count("create_service_order") == int(created)
+    if not created:
+        assert result.answer == "Сколько штук заказать?"
+
+
 def test_answer_with_an_invented_price_is_sent_back_for_correction():
     tools = Tools()
     llm = FakeLLM([call("get_price", part_id="P-1042B"), "Цена 4850 руб.", "Цена 2630 руб."])

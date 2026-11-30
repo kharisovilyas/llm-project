@@ -21,6 +21,7 @@ SYSTEM = (
     "Цены указывай в рублях, остатки в штуках. Различай отсутствие данных и нулевой остаток."
 )
 NUMBER = r"(?<![\w.,-])-?(?:\d{1,3}(?:[ \xa0\u202f]\d{3})+|\d+)(?:[.,]\d+)?(?!\d)"
+PRICE_IN_TEXT = re.compile(rf"{NUMBER}\s*(?:₽|руб\w*)", re.I)
 QUANTITY_NUMBER = re.compile(rf"({NUMBER})(\w*)")
 MEASURE = re.compile(rf"({NUMBER})\s*(руб|₽|шт|единиц)", re.I)
 ORDER_ID = re.compile(r"\bSO-\d+\b", re.I)
@@ -30,8 +31,17 @@ def _quantity_named(question: str, qty: object) -> bool:
     if type(qty) is not int or qty <= 0:
         return False
     # Убираем даже небрежно записанные коды вроде «AR 210».
-    prose = re.sub(r"\b[a-zа-я]{1,2}[- ]?\d{2,4}[a-zа-я]?\b", " ", question, flags=re.I)
-    return any(not suffix and "".join(number.split()) == str(qty) for number, suffix in QUANTITY_NUMBER.findall(prose))
+    prose = re.sub(
+        r"\b[a-zа-я]{1,2}[- ]?\d{2,4}[a-zа-я]?\b",
+        lambda match: " " if normalize_code(match[0]) else match[0],
+        question,
+        flags=re.I,
+    )
+    prose = PRICE_IN_TEXT.sub(" ", prose)
+    return any(
+        suffix.lower() in {"", "шт", "штук", "штуки", "штука", "штуку"} and "".join(number.split()) == str(qty)
+        for number, suffix in QUANTITY_NUMBER.findall(prose)
+    )
 
 
 def _order_args_valid(args: dict, codes: set[str]) -> bool:
